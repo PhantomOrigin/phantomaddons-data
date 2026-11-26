@@ -1,3 +1,5 @@
+> **Looking for the mod?** This repository only holds data files. The PhantomAddons mod is at **[PhantomOrigin/Phantom-Addons](https://github.com/PhantomOrigin/Phantom-Addons)**.
+
 # PhantomAddons Repo
 
 Item, pet, sack and greenhouse data for the PhantomAddons profile viewer, served from GitHub Pages:
